@@ -1,0 +1,6 @@
+{
+  "name": "Dulce Suyai",
+  "description": "Gestión financiera, escandallos, recetas, insumos y agenda de pedidos para pastelería artesanal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
